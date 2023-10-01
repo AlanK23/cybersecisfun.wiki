@@ -1,0 +1,1 @@
+Through this reading, I learned that computer troubleshooting and management is about trial and error a lot of the time. Checking for problems can be very dynamic. Helpful things to do are rebooting the PC, checking connection, cleaning up files, and testing each part separately. These measures will ensure the system calculates as it is supposed to.

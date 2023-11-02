@@ -1,0 +1,1 @@
+During this lab we learned more about scripting. We ran a weather script which displayed the weather for the next week. We also created a script which shows if a file exists or not using the file directory. Overall, scripting can be used for many purposes such as utilities or quality of life.
